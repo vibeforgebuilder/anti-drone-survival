@@ -1,0 +1,6 @@
+{
+  "name": "R7 V2 Anti-Drone Interceptor",
+  "description": "Tactical anti-drone RF jamming and interception web game with a 10-second cinematic hook, frequency band matching, HUD telemetry, and procedural Web Audio effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
